@@ -3,7 +3,6 @@ import {
   ArrowRight,
   Images,
   Phone,
-  MapPin,
   Clock,
   Check,
   Menu,
@@ -467,13 +466,6 @@ export default function App() {
                     <div>
                       <span>Телефон и WhatsApp</span>
                       <a href={CONTACTS.phoneHref}>{CONTACTS.phoneDisplay}</a>
-                    </div>
-                  </li>
-                  <li>
-                    <MapPin size={18} strokeWidth={1.6} />
-                    <div>
-                      <span>Мастерская и шоурум образцов</span>
-                      <p>ул. Мастеров, 14 · по предварительной записи</p>
                     </div>
                   </li>
                   <li>
