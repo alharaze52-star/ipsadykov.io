@@ -239,21 +239,6 @@ export default function App() {
                   <ArrowRight size={16} strokeWidth={1.6} />
                 </button>
               </div>
-
-              <dl className="hero__metrics">
-                <div>
-                  <dt>12 лет</dt>
-                  <dd>работаем с деревом и шпоном</dd>
-                </div>
-                <div>
-                  <dt>Свой цех</dt>
-                  <dd>контроль от распила до монтажа</dd>
-                </div>
-                <div>
-                  <dt>5 лет</dt>
-                  <dd>честной гарантии на фурнитуру</dd>
-                </div>
-              </dl>
             </div>
 
             <div className="hero__visual">

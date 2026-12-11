@@ -1,8 +1,8 @@
 // Контакты мастерской (удобно менять в одном месте)
 export const CONTACTS = {
-  phoneDisplay: '+7 (771) 160-20-45',
-  phoneHref: 'tel:+77711602045',
-  whatsappNumber: '77711602045',
+  phoneDisplay: '+7 (778) 333-30-28',
+  phoneHref: 'tel:+77783333028',
+  whatsappNumber: '77783333028',
 };
 
 export function buildWhatsAppUrl(message) {
